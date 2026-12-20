@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description:
     "Digital lab specimen. Exploring full-stack systems, AI, and scalable architecture.",
   icons: {
-    icon: "app/favicon.png",
+    icon: "/favicon.ico",
   },
 };
 

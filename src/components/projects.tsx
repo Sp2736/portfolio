@@ -23,7 +23,7 @@ const projectsData = [
     category: "college",
     description:
       "A centralized, role-based digital ecosystem designed to unify verified academic resources and structured learning roadmaps within a university environment.",
-    image: "./arcade.png",
+    image: "./arcade.webp",
     techStack: ["React", "Node.js", "Express", "MongoDB"],
     links: [
       {
@@ -52,7 +52,7 @@ const projectsData = [
     category: "college",
     description:
       "A smart knowledge management and note-taking tool. Organize thoughts, code snippets, and ideas efficiently in one centralized location.",
-    image: "./brainbin.png",
+    image: "./brainbin.webp",
     techStack: ["React", "TypeScript", "Next.js"],
     links: [
       {
@@ -75,7 +75,7 @@ const projectsData = [
     category: "college",
     description:
       "An autonomous, LLM-powered exploratory data analysis (EDA) framework that auto-generates research questions, writes self-correcting analysis code, and visualizes insights from raw datasets.",
-    image: "./datamind.png",
+    image: "./datamind.webp",
     techStack: ["Python", "LLMs", "Data Science", "React"],
     links: [
       {
@@ -100,7 +100,7 @@ const projectsData = [
     category: "college",
     description:
       "A database-free, gamified upskilling tracker where every completed task commits directly to Git. Features dynamic roadmaps, rollover scheduling, and local analytics.",
-    image: "./mastery-os.png",
+    image: "./mastery-os.webp",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "GitHub API"],
     links: [
       {
@@ -129,7 +129,7 @@ const projectsData = [
     category: "tools",
     description:
       "An AI-powered VS Code extension that automatically generates logic-focused documentation for code blocks using the Google Gemini 2.5 Flash API.",
-    image: "./logic-commenter.png",
+    image: "./logic-commenter.webp",
     techStack: ["TypeScript", "VS Code API", "Gemini AI"],
     links: [
       {
@@ -157,7 +157,7 @@ const projectsData = [
     title: "DARK ANGEL THEME",
     category: "tools",
     description: "A sleek, deep-blue dark theme for VS Code.",
-    image: "./dark-angel.png",
+    image: "./dark-angel.webp",
     techStack: ["JSON", "VS Code Theme", "UX Design"],
     links: [
       {
@@ -185,7 +185,7 @@ const projectsData = [
     title: "WHITE DEVIL THEME",
     category: "tools",
     description: "A crisp, minimal light theme for VS Code.",
-    image: "./white-devil.png",
+    image: "./white-devil.webp",
     techStack: ["JSON", "VS Code Theme", "UX Design"],
     links: [
       {
@@ -216,7 +216,7 @@ const projectsData = [
     category: "freelance",
     description:
       "A comprehensive role-based web portal using automated AI-driven SWOT analysis for counseling reports.",
-    image: "./swot-portal.png",
+    image: "./swot-portal.webp",
     techStack: ["Next.js", "TypeScript", "MongoDB", "Tailwind CSS", "NextAuth"],
     links: [
       {
@@ -245,7 +245,7 @@ const projectsData = [
     category: "freelance",
     description:
       "A modern real estate platform, made for a client, featuring dynamic property listings.",
-    image: "./sukoon.png",
+    image: "./sukoon.webp",
     techStack: ["Next.js", "React", "Tailwind CSS"],
     links: [
       {
@@ -268,7 +268,7 @@ const projectsData = [
     category: "freelance",
     description:
       "A robust financial management SaaS platform featuring dedicated investor and distributor modules. Includes secure API integrations, advanced capital gains reporting, and an ethical finance-oriented UI.",
-    image: "./finiq.png",
+    image: "./finiq.webp",
     techStack: ["Next.js", "Node.js", "Express", "SQL", "AWS"],
     links: [
       {
@@ -293,7 +293,7 @@ const projectsData = [
     category: "hackathon",
     description:
       "A centralized ERP platform simplifying how organizations track, allocate, and maintain physical assets. Features structured lifecycles and real-time booking visibility.",
-    image: "./asset-flow.png",
+    image: "./asset-flow.webp",
     techStack: ["ERP", "Asset Management", "Hackathon"],
     links: [
       {
@@ -322,7 +322,7 @@ const projectsData = [
     category: "hackathon",
     description:
       "An advanced AI-powered B2B Deal and Quotation Management System. Streamlines business transactions from initial AI-driven negotiation to fulfillment and invoicing.",
-    image: "./dealflow360.png",
+    image: "./dealflow360.webp",
     techStack: ["AI", "B2B SaaS", "Hackathon"],
     links: [
       {
@@ -347,7 +347,7 @@ const projectsData = [
     category: "creativity",
     description:
       "AI-generated music compositions — experimenting with Suno AI to produce original tracks across multiple genres and styles.",
-    image: "./suno.png",
+    image: "./suno.webp",
     techStack: ["Suno AI", "Prompt Engineering", "Audio"],
     links: [
       {
@@ -364,7 +364,7 @@ const projectsData = [
     category: "creativity",
     description:
       "A poetry collection of 20 interconnected poems tracing a first love's rise and dissolution. Published by Bookleaf Publication — India | USA | UK.",
-    image: "./bookleaf.jpeg",
+    image: "./bookleaf.webp",
     techStack: ["Creative Writing", "Poetry", "Publishing"],
     links: [
       {
