@@ -4,7 +4,7 @@ import { useEffect } from "react";
 
 export function ResumeOverride() {
   const handleDownload = () => {
-    const driveLink = "https://drive.google.com/drive/folders/1ObplkBI68RhaXJcWjxY4sDdxKi8M3irI_o_/view?usp=drive_link";
+    const driveLink = "https://drive.google.com/file/d/1zv9CKBeDgyHvTqo9u2q4jCnuWZ0KXJ60/view?usp=sharing";
     
     // Check if it's a direct file or folder link
     const fileIdMatch = driveLink.match(/\/d\/(.*?)(?:\/|\?|$)/);
